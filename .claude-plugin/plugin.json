@@ -1,0 +1,20 @@
+{
+  "name": "tokens-economy",
+  "version": "1.0.0",
+  "description": "Cut Claude Code token spend without losing quality: dense answers, layered reading, cheap delegation and session handoff.",
+  "author": {
+    "name": "LS AGI Brasil"
+  },
+  "homepage": "https://github.com/LEANDRO2025-OFICIAL/tokens-economy",
+  "repository": "https://github.com/LEANDRO2025-OFICIAL/tokens-economy",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "agent-skills",
+    "tokens",
+    "prompt-engineering",
+    "productivity",
+    "llm"
+  ]
+}

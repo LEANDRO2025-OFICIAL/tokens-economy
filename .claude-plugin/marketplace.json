@@ -1,0 +1,15 @@
+{
+  "name": "ls-agi-tokens-economy",
+  "description": "Cut Claude Code token spend without losing quality: dense answers, layered reading, cheap delegation and session handoff.",
+  "owner": {
+    "name": "LS AGI Brasil"
+  },
+  "plugins": [
+    {
+      "name": "tokens-economy",
+      "source": "./",
+      "description": "Cut Claude Code token spend without losing quality: dense answers, layered reading, cheap delegation and session handoff.",
+      "version": "1.0.0"
+    }
+  ]
+}
